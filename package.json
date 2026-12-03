@@ -1,57 +1,61 @@
 {
-	"name": "n8n-nodes-nudgelink",
-	"version": "0.1.0",
-	"description": "n8n community nodes for NudgeLink: campaigns, replies, leads and the do-not-contact list, plus polling triggers.",
-	"keywords": [
-		"n8n-community-node-package",
-		"n8n",
-		"nudgelink",
-		"linkedin",
-		"outreach"
-	],
-	"license": "MIT",
-	"homepage": "https://nudgelink.co",
-	"author": {
-		"name": "NudgeLink",
-		"email": "hello@nudgelink.co",
-		"url": "https://nudgelink.co"
-	},
-	"repository": {
-		"type": "git",
-		"url": "https://github.com/Kage7047/n8n-nodes-nudgelink"
-	},
-	"scripts": {
-		"build": "n8n-node build",
-		"build:watch": "tsc --watch",
-		"dev": "n8n-node dev",
-		"lint": "n8n-node lint",
-		"lint:fix": "n8n-node lint --fix",
-		"test": "node --test test/dedup.test.js",
-		"release": "n8n-node release",
-		"prepublishOnly": "n8n-node prerelease"
-	},
-	"files": [
-		"dist"
-	],
-	"n8n": {
-		"n8nNodesApiVersion": 1,
-		"strict": true,
-		"credentials": [
-			"dist/credentials/NudgeLinkApi.credentials.js"
-		],
-		"nodes": [
-			"dist/nodes/NudgeLink/NudgeLink.node.js",
-			"dist/nodes/NudgeLinkTrigger/NudgeLinkTrigger.node.js"
-		]
-	},
-	"devDependencies": {
-		"@n8n/node-cli": "^1.4.2",
-		"eslint": "9.39.4",
-		"prettier": "3.8.3",
-		"release-it": "20.2.0",
-		"typescript": "5.9.3"
-	},
-	"peerDependencies": {
-		"n8n-workflow": "*"
-	}
+  "name": "n8n-nodes-nudgelink",
+  "version": "0.1.0",
+  "description": "n8n community nodes for NudgeLink: campaigns, replies, leads and the do-not-contact list, plus polling triggers.",
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n",
+    "nudgelink",
+    "linkedin",
+    "outreach"
+  ],
+  "license": "MIT",
+  "homepage": "https://nudgelink.co",
+  "author": {
+    "name": "NudgeLink",
+    "email": "hello@nudgelink.co",
+    "url": "https://nudgelink.co"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Kage7047/n8n-nodes-nudgelink"
+  },
+  "scripts": {
+    "build": "n8n-node build",
+    "build:watch": "tsc --watch",
+    "dev": "n8n-node dev",
+    "lint": "n8n-node lint",
+    "lint:fix": "n8n-node lint --fix",
+    "test": "node --test test/dedup.test.js",
+    "release": "n8n-node release",
+    "prepublishOnly": "n8n-node prerelease"
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "strict": true,
+    "credentials": [
+      "dist/credentials/NudgeLinkApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/NudgeLink/NudgeLink.node.js",
+      "dist/nodes/NudgeLinkTrigger/NudgeLinkTrigger.node.js"
+    ]
+  },
+  "devDependencies": {
+    "@n8n/node-cli": "^1.4.2",
+    "eslint": "9.39.4",
+    "prettier": "3.8.3",
+    "release-it": "20.2.0",
+    "typescript": "5.9.3"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
 }
