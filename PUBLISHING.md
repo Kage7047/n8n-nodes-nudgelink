@@ -35,8 +35,8 @@ How the starter's workflow is triggered:
 Trusted Publishing vs token:
 
 - Trusted Publishing is set in npmjs.com → package settings → Publishing access → Trusted Publishers → GitHub Actions. Fields: owner `Kage7047`, repo `n8n-nodes-nudgelink`, workflow `publish.yml`, environment blank. The workflow comments describe this on the package's settings page, which suggests the **package must exist first**. Whether it can be configured before the first publish is **unconfirmed**.
-- So the first release most likely needs the token route. Create a granular access token on npm, scoped to `n8n-nodes-nudgelink`, with read and write. Add it in GitHub → Settings → Secrets and variables → Actions as `NPM_TOKEN`. The workflow writes it to `.npmrc` before publishing.
-- After the first publish succeeds, add the Trusted Publisher, confirm a later release publishes without the token, then delete the `NPM_TOKEN` secret.
+- So the first release most likely needs the token route. Create a granular access token on npm, scoped to `n8n-nodes-nudgelink`, with read and write. Add it in GitHub → Settings → Secrets and variables → Actions as `N8NNODESNUDGELINK` (the workflow maps it to `NPM_TOKEN`). The workflow writes it to `.npmrc` before publishing.
+- After the first publish succeeds, add the Trusted Publisher, confirm a later release publishes without the token, then delete the `N8NNODESNUDGELINK` secret and the npm token.
 - Check the tag: release-it's default tag name is **unconfirmed** for this setup. The tag must be `0.1.0`, not `v0.1.0`, or the workflow will not run.
 
 Before releasing: `git status` clean, on `main`, `package-lock.json` committed (CI runs `npm ci`).
