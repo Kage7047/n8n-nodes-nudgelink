@@ -4,7 +4,7 @@ Community nodes for [NudgeLink](https://nudgelink.co) in n8n. They use the same 
 
 Public API documentation: https://nudgelink.co/docs/api
 
-> Status: 0.1.0. Install it from n8n: Settings → Community nodes → Install → `n8n-nodes-nudgelink`.
+> Status: 0.1.1. Install it from n8n: Settings → Community nodes → Install → `n8n-nodes-nudgelink`.
 
 ## Install
 
